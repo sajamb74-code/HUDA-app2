@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Huda",
+    "slug": "huda-navigation-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.huda.navigation",
+      "infoPlist": {
+        "NSSupportsLiveActivities": true,
+        "UIBackgroundModes": [
+          "location",
+          "fetch",
+          "location",
+          "fetch"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-localization",
+      [
+        "@kingstinct/react-native-activity-kit",
+        {
+          "widgetName": "HudaNavigationWidget",
+          "widgetDisplayName": "Huda Navigation"
+        }
+      ]
+    ],
+    "extra": {
+      "EXPO_PUBLIC_API_URL": "http://172.20.10.3:8000/api/v1"
+    }
+  }
+}
